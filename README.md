@@ -36,7 +36,7 @@ I've built a personal [homelab](https://github.com/Kyrd0x/mini-rack) that runs:
 * 📦 **TrueNAS** for storage
 * 🗄️ All neatly packed in a compact **10” rack**
 
-![Homelab](images/mini-rack2.png)
+![Homelab](images/mini-rack2.jpg)
 
 ---
 
