@@ -36,11 +36,11 @@ I've built a personal [homelab](https://github.com/Kyrd0x/mini-rack) that runs:
 * 📦 **TrueNAS** for storage
 * 🗄️ All neatly packed in a compact **10” rack**
 
-![Homelab](images/mini-rack.png)
+![Homelab](images/mini-rack2.png)
 
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kyrd0x&theme=shadow_blue&hide_border=true&include_all_commits=true&count_private=true" width="70%" />
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Kyrd0x&theme=shadow_blue&hide_border=true" width="70%" />
+  <!-- img src="https://github-readme-stats.vercel.app/api?username=Kyrd0x&theme=shadow_blue&hide_border=true&include_all_commits=true&count_private=true" width="70%" /-->
+  <img src="https://streak-stats.demolab.com/?user=Kyrd0x&theme=shadow_blue&hide_border=true" width="70%" />
 </p>
